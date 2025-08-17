@@ -1,0 +1,20 @@
+Allows interacting with OpenAI Model (gpt-4o) for inferencing/prompting using Spring Boot 3.X with Langchain4j framework.
+Example shows how to analyze user input text/prompt for sentiment detection.  
+
+Pre-Req:
+Java 17 
+Spring Boot 3.X and Langchain4j framework
+Free API key from https://financialmodelingprep.com (for latest stock information-just register in that site)
+
+Steps:
+1. Downlaod project from repo.
+2. Add OpenAI API key in application.properties. Better to use environment variable and read the value from there. You can get api key from OpenAI web site. 
+3. Run Spring Boot application SentimentanalysisdemoApplication.java from IDE or terminal.
+4. Access endpoint from postman or browser
+
+User: http://localhost:8080/analyze?userMessage=Hello
+LLM: Neutral
+
+User: http://localhost:8080/analyze?userMessage=Hello, I am feeling very relaxed today!
+LLM: Positive
+
